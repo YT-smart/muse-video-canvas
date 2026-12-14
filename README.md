@@ -2,7 +2,7 @@
 
 > 在无限画布上用节点和 Agent 生成图片与视频
 
-![封面](screenshots/01.png)
+![封面](https://drive.google.com/uc?export=view&id=1dou0fR_86aSLpd05xJUwmeZcQ5jCrQAo)
 
 ## 解决什么问题
 
@@ -29,7 +29,7 @@
 
 ## 截图
 
-![](screenshots/01.png)
+![](https://drive.google.com/uc?export=view&id=1dou0fR_86aSLpd05xJUwmeZcQ5jCrQAo)
 
 ## 安装
 
